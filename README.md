@@ -5,7 +5,7 @@
 **[Download](https://cloudsp.gumroad.com/l/asp-june-16th)** · VST3 and CLAP · Windows, macOS, Linux
 
 A stereo chorus with three types, as a free audio plugin (VST3 and CLAP).
-**Inspired by the built-in chorus of a classic 1980s analog synthesizer.**
+**Inspired by the chorus of the Roland Juno-60.**
 
 - **ASP** stands for **Analog Simulation Project**: a series of plugins by ClouDSP that model
   classic analog studio equipment.
@@ -217,4 +217,5 @@ existing software, and wrote our own model.
   graphics and the name are our own.
 - It does not claim to be the original hardware or an official version of it.
 
+Roland and Juno-60 are trademarks of their owner, named here only to say which hardware inspired this plugin.
 VST is a registered trademark of Steinberg Media Technologies GmbH.

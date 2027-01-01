@@ -6,6 +6,8 @@ ASP June-16th Chorus is a free stereo chorus plugin by ClouDSP. It is a model of
 a classic analog synthesizer of the early 1980s: three buttons that turn a plain, flat sound into a
 wide, warm and moving one, with the soft background noise of old circuits if you want it.
 
+**Inspired by the chorus of the Roland Juno-60.**
+
 This manual explains every control, gives you some starting points, and answers common questions.
 You do not need to know the original hardware to use it.
 
@@ -778,6 +780,8 @@ each licence, is listed in the plugin under **About > Licences & Credits**.
 ASP June-16th Chorus is an independent software model. ClouDSP has no connection to any maker of the
 hardware that inspired it, and the plugin is not made, licensed or endorsed by them. The name,
 graphics and code are our own.
+
+Roland and Juno-60 are trademarks of their owner, named here only to say which hardware inspired this plugin.
 
 VST is a registered trademark of Steinberg Media Technologies GmbH.
 

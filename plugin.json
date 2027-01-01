@@ -2,7 +2,7 @@
   "id": "june-16th",
   "name": "ASP June-16th Chorus",
   "author": "ClouDSP",
-  "description": "Stereo chorus modelled on the built-in chorus of a classic 1980s analog synthesizer: three types, its own noise and a noise gate.",
+  "description": "Stereo chorus with three types, its own noise and a noise gate. Inspired by the chorus of the Roland Juno-60.",
   "type": "effect",
   "tags": ["Chorus", "Modulation", "Stereo", "Analog"],
   "license": "agpl-3.0",
