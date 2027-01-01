@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<AnalogPreset plugin="june-16th" version="1" name="Light">
+  <Notes></Notes>
+  <Param id="chorus_mode" value="1"/>
+  <Param id="mix" value="20"/>
+  <Param id="noise" value="0"/>
+  <Param id="noise_gate" value="0"/>
+  <Param id="mono_input" value="1"/>
+  <Param id="width" value="50"/>
+  <Param id="x_trim_in" value="0"/>
+  <Param id="x_trim_out" value="0"/>
+  <Param id="x_mix" value="100"/>
+  <State key="x_trim_link" value="0"/>
+</AnalogPreset>

@@ -1,0 +1,15 @@
+{
+  "id": "june-16th",
+  "name": "ASP June-16th Chorus",
+  "author": "ClouDSP",
+  "description": "Stereo chorus modelled on the built-in chorus of a classic 1980s analog synthesizer: three types, its own noise and a noise gate.",
+  "type": "effect",
+  "tags": ["Chorus", "Modulation", "Stereo", "Analog"],
+  "license": "agpl-3.0",
+  "url": "https://github.com/cloudsp-audio/asp-june-16th",
+  "version": "1.0.0",
+  "formats": ["vst3", "clap"],
+  "systems": ["win", "mac", "linux"],
+  "architectures": ["x64", "arm64"],
+  "manual": "plugins/devices/june-16th/manual/manual.md"
+}
