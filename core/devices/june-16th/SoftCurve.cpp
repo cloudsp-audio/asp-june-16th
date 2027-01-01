@@ -113,7 +113,8 @@ void SoftCurve::Doubled<pairs, Inner, pad, longest>::process(const float *input,
     std::copy_n(input_.data(), kept, source.data());
     std::copy_n(input, count, source.data() + kept);
     std::fill_n(source.data() + kept + count, 4, 0.0f);
-    std::array<float, 2 * longest + 8> doubled, doubledChange;
+    std::array<float, 2 * longest + 8> doubled{};
+    std::array<float, 2 * longest + 8> doubledChange;
     for (std::size_t n = 0; n < count; n += 4) {
         std::array<float, 4> between;
         math::storeQuad(halfway<pairs>(&source[n]), between.data());

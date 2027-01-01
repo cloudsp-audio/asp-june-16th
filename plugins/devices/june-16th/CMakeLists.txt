@@ -60,6 +60,7 @@ juce_add_plugin(june_16th_plugin
     LV2URI "https://cloudsp.com/plugins/june-16th"
     PLUGIN_MANUFACTURER_CODE Clds
     PLUGIN_CODE Jn16
+    ICON_BIG "${CMAKE_CURRENT_SOURCE_DIR}/icon/icon.png"
     FORMATS ${PLUGIN_FORMATS} Standalone
     IS_SYNTH FALSE
     NEEDS_MIDI_INPUT FALSE
